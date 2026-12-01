@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OUTR MCA Department Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <img src="images/outr-logo.jpg" alt="OUTR Logo">
+  <h2>OUTR MCA Department</h2>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#syllabus">Syllabus</a>
+    <a class="login" href="https://outr-erp.cet.edu.in/login" target="_blank">Login</a>
+  </nav>
+</header>
+
+<div class="notice">
+  <b>NOTICE:</b>
+  <div class="ticker"><span>
+    Internal examination schedule will be announced soon. &nbsp; • &nbsp;
+    Submit all assignments before the deadline. &nbsp; • &nbsp;
+    Technical seminar registration is now open. &nbsp; • &nbsp;
+    Project review dates will be announced shortly. &nbsp; • &nbsp;
+    Check the portal regularly for department updates.
+  </span></div>
+</div>
+
+<main>
+  <details open id="home">
+    <summary>Home – MCA Department Portal</summary>
+    <section class="campus">
+      <div class="slides">
+        <img src="images/campus-1.jpg" alt="Campus Image 1">
+        <img src="images/campus-2.jpg" alt="Campus Image 2">
+        <img src="images/mca-event.jpg" alt="MCA Department Event">
+      </div>
+      <div class="overlay"></div>
+      <div class="welcome">
+        <h1>MCA Department Portal</h1>
+        <p>Odisha University of Technology and Research, Bhubaneswar</p>
+        <h3>Learn • Practice • Innovate</h3>
+      </div>
+      <button class="prev" onclick="move(-1)" aria-label="Previous image">❮</button>
+      <button class="next" onclick="move(1)" aria-label="Next image">❯</button>
+      <div class="dots"></div>
+    </section>
+  </details>
+
+  <details id="about">
+    <summary>About the Department</summary>
+    <div class="content">
+      <h3>Master of Computer Applications</h3>
+      <p>The MCA programme focuses on computer applications,
+      programming, software development and modern technologies.</p>
+      <h3>Programme Objectives</h3>
+      <ul>
+        <li>Develop programming and problem-solving skills.</li>
+        <li>Understand software development concepts.</li>
+        <li>Gain practical knowledge through projects.</li>
+        <li>Prepare for careers in the IT industry.</li>
+      </ul>
+    </div>
+  </details>
+
+  <details id="syllabus">
+    <summary>MCA Syllabus</summary>
+    <div class="content">
+        <a href="10-CS-Syllabus-MCA_1.pdf" download>Download PDF</a>
+    </div>
+  </details>
+</main>
+
+<footer>© OUTR MCA Department | Bhubaneswar, Odisha</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
